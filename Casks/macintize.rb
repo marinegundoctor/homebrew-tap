@@ -1,6 +1,6 @@
 cask "macintize" do
-  version "3.1.6"
-  sha256 "544cffddd2b31e1f5f65023a1116652d7222f201a3ead150389d9c31d1984570"
+  version "3.1.7"
+  sha256 "43cba323eee808d7c160f031afda2a3c60551b3495606dd80716ed9baa86d467"
 
   url "https://github.com/marinegundoctor/macintize/releases/download/v#{version}/macintize-#{version}-arm64.dmg"
   name "macintize"
